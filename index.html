@@ -585,6 +585,24 @@ header nav a:hover {
     transform: scale(1.06);
 }
 
+.shedrack-photo img {
+    width: 86%;
+    height: 86%;
+    margin: 7%;
+    object-fit: contain;
+    object-position: center top;
+    transform: scale(1);
+}
+
+.investor-card:hover .shedrack-photo img {
+    transform: scale(1.04);
+}
+
+#shedrackPreview img {
+    object-fit: contain;
+    object-position: center top;
+}
+
 .investor-name {
     font-size: 1.55rem;
     font-weight: 800;
@@ -1306,11 +1324,10 @@ input:focus-visible {
 
         <!-- Investor 1: Shedrack Thadey Masawe -->
         <div class="investor-card">
-          <div class="investor-photo">
+          <div class="investor-photo shedrack-photo">
             <!-- TODO: Replace this img src with your real photo of Shedrack,
                  e.g. src="shedrack.jpg" -->
-            <img src="investrer 1.jpeg"align-items="center">
-                 alt="Shedrack Thadey Masawe">
+            <img src="investrer 1.jpeg" alt="Shedrack Thadey Masawe">
           </div>
           <div class="investor-name">Shedrack Thadey Masawe</div>
           <div class="investor-role">Founding Investor</div>
@@ -1329,8 +1346,7 @@ input:focus-visible {
           <div class="investor-photo">
             <!-- TODO: Replace this img src with your real photo of Honesty,
                  e.g. src="honesty.jpg" -->
-            <img src="investrer 2.jpeg">
-                 alt="Honesty Lyaruu">
+            <img src="investrer 2.jpeg" alt="Honesty Lyaruu">
           </div>
           <div class="investor-name">Honesty Lyaruu</div>
           <div class="investor-role">Second Investor</div>
