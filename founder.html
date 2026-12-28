@@ -1,0 +1,1507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>Hope Foundation • Orphan Support | Shedrack & Honesty</title>
+
+  <!-- ================= META TAGS WITH LOGO ================= -->
+  <meta name="description" content="Hope Foundation - Supporting orphans and vulnerable children. Meet our investors Shedrack Thadey Masawe (0793720800) and Honesty Lyaruu (0794285902).">
+  <meta name="keywords" content="orphan support, Hope Foundation, Shedrack Thadey Masawe, Honesty Lyaruu, charity, children">
+  <meta name="author" content="Hope Foundation">
+
+  <!-- Open Graph (Facebook/WhatsApp preview) -->
+  <meta property="og:title" content="Px Foundation • Orphan Support">
+  <meta property="og:description" content="Every child deserves hope. Join Shedrack & Honesty in supporting orphans.">
+  <meta property="og:type" content="website">
+  <!-- TODO: Replace with your hosted logo URL -->
+  <meta property="og:image" content="https://via.placeholder.com/512x512/f7b731/1f4e5f?text=Hope+Foundation+Logo">
+  <meta property="og:url" content="https://hopefoundation.example.com">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PX FOUNDATION • Orphan Support">
+  <meta name="twitter:description" content="Every child deserves hope.">
+  <meta name="twitter:image" content="https://via.placeholder.com/512x512/f7b731/1f4e5f?text=Hope+Foundation+Logo">
+
+  <!-- ================= FAVICON (LOGO IN BROWSER TAB) ================= -->
+  <!-- TODO: Replace href with your own logo file, e.g. href="logo.png" -->
+  <link rel="icon" type="image/svg+xml"
+    href="logo.jpeg">
+
+  <!-- Font Awesome 6 (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <style>
+   
+/* =========================================================
+   HOPE FOUNDATION — PREMIUM RESPONSIVE STYLESHEET
+   Desktop | Tablet | Mobile
+========================================================= */
+
+/* ---------- 1. ROOT & RESET ---------- */
+
+:root {
+    --primary: #1f4e5f;
+    --primary-dark: #153b49;
+    --primary-light: #426b7a;
+    --gold: #f7b731;
+    --gold-dark: #e6a51f;
+    --background: #f9f7f4;
+    --white: #ffffff;
+    --text: #1e2b2f;
+    --muted: #6d8087;
+
+    --radius-sm: 12px;
+    --radius-md: 22px;
+    --radius-lg: 36px;
+
+    --shadow-sm: 0 5px 18px rgba(31, 78, 95, 0.06);
+    --shadow-md: 0 15px 35px rgba(31, 78, 95, 0.09);
+    --shadow-lg: 0 25px 55px rgba(31, 78, 95, 0.13);
+
+    --transition: 0.35s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* ---------- 2. ANIMATIONS ---------- */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulseGlow {
+    0% {
+        box-shadow: 0 0 0 0 rgba(247, 183, 49, 0.35);
+    }
+    70% {
+        box-shadow: 0 0 0 16px rgba(247, 183, 49, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(247, 183, 49, 0);
+    }
+}
+
+@keyframes softBreath {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.025);
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -500px 0;
+    }
+    100% {
+        background-position: 500px 0;
+    }
+}
+
+/* ---------- 3. GENERAL LAYOUT ---------- */
+
+.container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.phone-frame {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    background: var(--background);
+    overflow: hidden;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+section {
+    width: 100%;
+}
+
+.section-title {
+    font-size: clamp(2rem, 4vw, 2.6rem);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 2rem;
+    text-align: center;
+    color: var(--primary);
+    letter-spacing: -0.04em;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 75px;
+    height: 4px;
+    margin: 15px auto 0;
+    border-radius: 10px;
+    background: var(--gold);
+    animation: softBreath 3s infinite ease-in-out;
+}
+
+/* ---------- 4. LOGO ---------- */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+
+    background: var(--gold);
+    color: var(--primary);
+    font-size: 25px;
+
+    box-shadow: var(--shadow-sm);
+    animation: float 4s infinite ease-in-out;
+}
+
+.logo-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.logo-text {
+    font-size: clamp(1.3rem, 3vw, 1.8rem);
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: -0.04em;
+}
+
+.logo-text span {
+    color: var(--gold-dark);
+}
+
+/* ---------- 5. HEADER ---------- */
+
+header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    padding: 14px 0;
+
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.035);
+}
+
+.header-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: var(--primary);
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: color var(--transition);
+}
+
+header nav a:hover {
+    color: var(--gold-dark);
+}
+
+/* ---------- 6. HERO SECTION ---------- */
+
+.hero {
+    position: relative;
+    min-height: 85vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 80px 20px;
+
+    background:
+        radial-gradient(circle at 15% 20%, rgba(247,183,49,0.15), transparent 35%),
+        linear-gradient(145deg, #f0f6fa 0%, #fdf5e6 100%);
+
+    overflow: hidden;
+    border-radius: 0 0 60px 60px;
+    margin-bottom: 3rem;
+}
+
+.hero-bg-kids {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.hero-bg-kids i {
+    position: absolute;
+    font-size: 8rem;
+    color: rgba(247, 183, 49, 0.08);
+    animation: float 8s infinite ease-in-out;
+}
+
+.hero-bg-kids i:nth-child(1) {
+    top: 5%;
+    left: 2%;
+    font-size: 10rem;
+}
+
+.hero-bg-kids i:nth-child(2) {
+    bottom: 8%;
+    right: 4%;
+    font-size: 12rem;
+    animation-duration: 12s;
+}
+
+.hero-bg-kids i:nth-child(3) {
+    top: 30%;
+    left: 85%;
+    font-size: 9rem;
+    animation-duration: 10s;
+}
+
+.hero-bg-kids i:nth-child(4) {
+    bottom: 20%;
+    left: 10%;
+    font-size: 11rem;
+    animation-duration: 14s;
+}
+
+.hero-bg-kids i:nth-child(5) {
+    top: 60%;
+    left: 45%;
+    font-size: 7rem;
+    animation-duration: 9s;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 900px;
+    padding: 2rem 1rem;
+    text-align: center;
+    animation: fadeSlideUp 1s ease-out;
+}
+
+.hero-logo {
+    width: 115px;
+    height: 115px;
+    margin: 0 auto 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    overflow: hidden;
+
+    background: var(--gold);
+    border: 6px solid white;
+    color: var(--primary);
+    font-size: 55px;
+
+    box-shadow: 0 20px 40px rgba(247, 183, 49, 0.25);
+    animation: float 5s infinite ease-in-out;
+}
+
+.hero-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-content h1 {
+    font-size: clamp(2.5rem, 6vw, 4.3rem);
+    font-weight: 900;
+    color: var(--primary);
+    line-height: 1.13;
+    letter-spacing: -0.05em;
+    margin-bottom: 1.2rem;
+}
+
+.hero-content h1 span {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--gold), #f5a623);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-content p {
+    max-width: 680px;
+    margin: 0 auto 2.3rem;
+    font-size: clamp(1rem, 2vw, 1.35rem);
+    color: var(--primary-light);
+}
+
+.hero-cta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+/* ---------- 7. BUTTONS ---------- */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 15px 32px;
+    min-height: 52px;
+
+    border: 2px solid transparent;
+    border-radius: 50px;
+
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+
+    transition:
+        background var(--transition),
+        color var(--transition),
+        transform var(--transition),
+        box-shadow var(--transition);
+}
+
+.btn-primary {
+    background: var(--gold);
+    color: var(--primary);
+    box-shadow: 0 8px 20px rgba(247, 183, 49, 0.16);
+}
+
+.btn-primary:hover {
+    background: var(--gold-dark);
+    transform: translateY(-4px);
+    box-shadow: 0 16px 30px rgba(247, 183, 49, 0.28);
+}
+
+.btn-outline {
+    background: transparent;
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.btn-outline:hover {
+    background: var(--primary);
+    color: var(--white);
+    transform: translateY(-4px);
+}
+
+/* ---------- 8. INVESTORS SECTION ---------- */
+
+.investors {
+    padding: 5rem 0;
+}
+
+.investor-grid {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin-top: 2.5rem;
+}
+
+.investor-card {
+    position: relative;
+    width: 320px;
+    max-width: 100%;
+    min-width: 0;
+
+    padding: 32px 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    background: var(--white);
+    border: 1px solid rgba(247, 183, 49, 0.18);
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-md);
+
+    overflow: hidden;
+
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition),
+        border-color var(--transition);
+
+    animation: fadeSlideUp 0.8s both;
+}
+
+.investor-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+    box-shadow: var(--shadow-lg);
+}
+
+/* PROFILE PHOTO — FIXED CIRCULAR DESIGN */
+
+.investor-photo {
+    width: 180px;
+    height: 180px;
+    min-width: 180px;
+    flex: 0 0 180px;
+    aspect-ratio: 1 / 1;
+
+    margin: 0 auto 24px;
+    padding: 5px;
+
+    display: block;
+    position: relative;
+
+    border-radius: 50%;
+    overflow: hidden;
+
+    background: white;
+    border: 2px solid var(--gold);
+
+    box-shadow:
+        0 8px 25px rgba(31, 78, 95, 0.12),
+        0 0 0 6px rgba(247, 183, 49, 0.10);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.investor-photo img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+    max-width: none;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    /* Rekebisha hii kulingana na sehemu ya uso kwenye picha */
+    object-position: center 25%;
+
+    transition: transform 0.45s ease;
+}
+
+.investor-card:hover .investor-photo {
+    transform: translateY(-5px) scale(1.04);
+
+    box-shadow:
+        0 15px 35px rgba(31, 78, 95, 0.18),
+        0 0 0 7px rgba(247, 183, 49, 0.16);
+}
+
+.investor-card:hover .investor-photo img {
+    transform: scale(1.06);
+}
+
+.investor-name {
+    font-size: 1.55rem;
+    font-weight: 800;
+    color: var(--primary);
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.investor-role {
+    color: var(--gold-dark);
+    font-weight: 700;
+    margin-bottom: 22px;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    font-size: 0.82rem;
+}
+
+.investor-actions {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: auto;
+}
+
+.investor-link {
+    min-height: 42px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 10px 18px;
+
+    background: #f1f6f9;
+    color: var(--primary);
+
+    border-radius: 50px;
+    text-decoration: none;
+
+    font-size: 0.9rem;
+    font-weight: 700;
+
+    transition:
+        background var(--transition),
+        color var(--transition),
+        transform var(--transition);
+}
+
+.investor-link i {
+    font-size: 1.1rem;
+}
+
+.investor-link.whatsapp:hover {
+    background: #25D366;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.investor-link.call:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* ---------- 9. MEDIA & BRANDING ---------- */
+
+.media-branding {
+    padding: 5rem 0;
+
+    background:
+        linear-gradient(120deg, #ffffff 0%, #fef9ef 100%);
+
+    border-radius: 55px;
+    margin: 2rem 0;
+}
+
+.upload-note {
+    max-width: 720px;
+    margin: 0 auto 2rem;
+    padding: 15px 20px;
+
+    text-align: center;
+    color: var(--primary-light);
+    font-size: 0.95rem;
+
+    background: #fff8e6;
+    border: 1px dashed var(--gold);
+    border-radius: 16px;
+}
+
+.upload-grid {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 2rem;
+}
+
+.upload-slot {
+    width: 220px;
+    max-width: 100%;
+    text-align: center;
+}
+
+.upload-preview {
+    width: 200px;
+    height: 200px;
+    max-width: 100%;
+
+    margin: 0 auto 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f1f6f9;
+    color: var(--gold);
+    border: 2px dashed var(--gold);
+    border-radius: 28px;
+
+    overflow: hidden;
+    font-size: 3rem;
+
+    transition:
+        background var(--transition),
+        transform var(--transition);
+}
+
+.upload-preview:hover {
+    background: #fff8e6;
+    transform: translateY(-4px);
+}
+
+.upload-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.upload-slot label {
+    display: block;
+    margin-bottom: 10px;
+
+    color: var(--primary);
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.upload-slot input[type="file"] {
+    width: 100%;
+    max-width: 100%;
+    font-size: 0.8rem;
+    color: var(--primary-light);
+}
+
+/* ---------- 10. KIDS GALLERY ---------- */
+
+.kids-gallery {
+    padding: 5rem 0;
+
+    background:
+        linear-gradient(120deg, #eef7fb 0%, #fef9ef 100%);
+
+    border-radius: 75px 75px 40px 40px;
+    margin: 2rem 0;
+}
+
+.gallery-grid {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-top: 2.5rem;
+}
+
+.gallery-item {
+    width: 220px;
+    height: 220px;
+    flex: 0 1 220px;
+
+    border: 5px solid white;
+    border-radius: 35px;
+
+    overflow: hidden;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    box-shadow: var(--shadow-md);
+
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition),
+        border-color var(--transition);
+}
+
+.gallery-item:hover {
+    transform: translateY(-8px) scale(1.035);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--gold);
+}
+
+/* ---------- 11. PARTNERS ---------- */
+
+.partners {
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.partner-logos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 45px;
+    margin-top: 2.5rem;
+}
+
+.partner-logos a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--primary-light);
+    opacity: 0.75;
+
+    font-size: 2.2rem;
+    text-decoration: none;
+
+    transition:
+        color var(--transition),
+        opacity var(--transition),
+        transform var(--transition);
+}
+
+.partner-logos a:hover {
+    opacity: 1;
+    color: var(--gold-dark);
+    transform: translateY(-5px);
+}
+
+/* ---------- 12. FOOTER ---------- */
+
+footer {
+    padding: 3.5rem 20px;
+
+    background: var(--primary);
+    color: rgba(255, 255, 255, 0.85);
+
+    border-radius: 55px 55px 0 0;
+    margin-top: 2rem;
+
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.footer-content i {
+    color: var(--gold);
+    margin: 0 7px;
+}
+
+footer a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- 13. TABLET RESPONSIVENESS ---------- */
+
+@media (max-width: 992px) {
+    .container {
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .investor-grid {
+        gap: 25px;
+    }
+
+    .investor-card {
+        width: 300px;
+    }
+
+    .gallery-item {
+        width: 190px;
+        height: 190px;
+        flex-basis: 190px;
+    }
+}
+
+/* ---------- 14. MOBILE RESPONSIVENESS ---------- */
+
+@media (max-width: 768px) {
+    .container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    header {
+        padding: 12px 0;
+    }
+
+    .header-flex {
+        justify-content: center;
+        text-align: center;
+    }
+
+    header nav {
+        width: 100%;
+        gap: 18px;
+    }
+
+    header nav a {
+        font-size: 0.88rem;
+    }
+
+    .hero {
+        min-height: 72vh;
+        padding: 60px 16px;
+        border-radius: 0 0 38px 38px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(2.2rem, 7vw, 3rem);
+    }
+
+    .hero-content p {
+        font-size: 1.05rem;
+    }
+
+    .hero-logo {
+        width: 95px;
+        height: 95px;
+        font-size: 43px;
+    }
+
+    .hero-bg-kids i {
+        font-size: 5rem;
+    }
+
+    .investors,
+    .media-branding,
+    .kids-gallery,
+    .partners {
+        padding-top: 3.5rem;
+        padding-bottom: 3.5rem;
+    }
+
+    .investor-card {
+        width: min(100%, 340px);
+    }
+
+    .investor-photo {
+        width: 165px;
+        height: 165px;
+        min-width: 165px;
+        flex-basis: 165px;
+    }
+
+    .media-branding,
+    .kids-gallery {
+        border-radius: 35px;
+    }
+
+    .gallery-grid {
+        gap: 18px;
+    }
+
+    .gallery-item {
+        width: 165px;
+        height: 165px;
+        flex-basis: 165px;
+        border-radius: 25px;
+    }
+
+    .partner-logos {
+        gap: 30px;
+    }
+
+    footer {
+        border-radius: 35px 35px 0 0;
+    }
+}
+
+/* ---------- 15. SMALL MOBILE ---------- */
+
+@media (max-width: 480px) {
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .logo {
+        gap: 8px;
+    }
+
+    .logo-icon {
+        width: 40px;
+        height: 40px;
+        flex-basis: 40px;
+        font-size: 20px;
+    }
+
+    .logo-text {
+        font-size: 1.35rem;
+    }
+
+    header nav {
+        gap: 13px;
+    }
+
+    header nav a {
+        font-size: 0.8rem;
+    }
+
+    .hero {
+        min-height: 68vh;
+        padding: 45px 14px;
+        margin-bottom: 2rem;
+    }
+
+    .hero-content {
+        padding: 1.5rem 0.3rem;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(1.95rem, 9vw, 2.5rem);
+        line-height: 1.18;
+    }
+
+    .hero-content p {
+        font-size: 0.98rem;
+        margin-bottom: 1.8rem;
+    }
+
+    .hero-logo {
+        width: 85px;
+        height: 85px;
+        font-size: 38px;
+        margin-bottom: 20px;
+    }
+
+    .hero-bg-kids i {
+        display: none;
+    }
+
+    .hero-cta {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 13px 20px;
+        font-size: 0.95rem;
+    }
+
+    .section-title {
+        font-size: 1.85rem;
+        margin-bottom: 1.6rem;
+    }
+
+    .investor-grid {
+        gap: 22px;
+    }
+
+    .investor-card {
+        width: 100%;
+        max-width: 350px;
+        padding: 28px 18px;
+        border-radius: 27px;
+    }
+
+    .investor-photo {
+        width: 155px;
+        height: 155px;
+        min-width: 155px;
+        flex-basis: 155px;
+        margin-bottom: 20px;
+    }
+
+    .investor-name {
+        font-size: 1.4rem;
+    }
+
+    .investor-actions {
+        gap: 9px;
+    }
+
+    .investor-link {
+        padding: 10px 15px;
+        font-size: 0.84rem;
+    }
+
+    .upload-grid {
+        gap: 25px;
+    }
+
+    .upload-slot {
+        width: 100%;
+        max-width: 230px;
+    }
+
+    .upload-preview {
+        width: 170px;
+        height: 170px;
+        border-radius: 23px;
+    }
+
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+    }
+
+    .gallery-item {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        border-radius: 20px;
+        border-width: 4px;
+    }
+
+    .partner-logos {
+        gap: 25px;
+    }
+
+    .partner-logos a {
+        font-size: 1.8rem;
+    }
+
+    footer {
+        padding: 2.5rem 15px;
+    }
+}
+
+/* ---------- 16. VERY SMALL DEVICES ---------- */
+
+@media (max-width: 350px) {
+    .logo-text {
+        font-size: 1.15rem;
+    }
+
+    header nav {
+        gap: 9px;
+    }
+
+    header nav a {
+        font-size: 0.74rem;
+    }
+
+    .investor-photo {
+        width: 140px;
+        height: 140px;
+        min-width: 140px;
+        flex-basis: 140px;
+    }
+
+    .investor-link {
+        padding: 9px 12px;
+        font-size: 0.78rem;
+    }
+
+    .section-title {
+        font-size: 1.65rem;
+    }
+}
+
+/* ---------- 17. ACCESSIBILITY ---------- */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    .hero-logo {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    overflow: hidden;
+}
+
+.hero-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+.hero-logo {
+    margin-bottom: 30px;
+    flex-shrink: 0;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-content h1 {
+    margin-top: 15px;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.hero-content p {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+}
+
+  </style>
+</head>
+<body>
+  <div class="phone-frame">
+
+    <!-- ================= HEADER WITH LOGO ================= -->
+    <header>
+      <div class="container header-flex">
+        <div class="logo">
+         
+<div class="logo-icon">
+    <img src="logo.jpeg" alt="Hope Foundation Logo">
+</div>
+<div style="display: flex; flex-direction: column; align-items: left; gap: 15px;">
+
+    <div class="logo-text">Px<span>Foundation</span></div>
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: left; gap: 15px;">
+        <a href="#investors" style="text-decoration: none; color: #1f4e5f; font-weight: 600; padding: 8px 16px;">Investors</a>
+
+        <a href="#gallery" style="text-decoration: none; color: #1f4e5f; font-weight: 600; padding: 8px 16px;">Gallery</a>
+
+        <a href="#media" style="text-decoration: none; color: #1f4e5f; font-weight: 600; padding: 8px 16px;">Media</a>
+    </div>
+
+    </header>
+
+    <!-- ================= HERO (LOGO + ANIMATED KIDS) ================= -->
+    <section class="hero">
+      <div class="hero-bg-kids">
+        <i class="fas fa-child"></i>
+        <i class="fas fa-child"></i>
+        <i class="fas fa-child"></i>
+        <i class="fas fa-child"></i>
+        <i class="fas fa-child"></i>
+      </div>
+
+
+  <div class="container hero-content"
+     style="display:flex; flex-direction:column; align-items:center; text-align:center;">
+
+    <!-- LOGO -->
+    <div class="hero-logo">
+        <img src="logo.jpeg" alt="Foundation Logo">
+    </div>
+
+    <!-- MAIN HEADING -->
+    <h1>Every Child Deserves <span>Hope</span></h1>
+
+    <!-- DESCRIPTION -->
+    <p>
+        We support orphans and vulnerable children with education,
+        nutrition, and love. Join our mission.
+    </p>
+
+    <!-- BUTTONS -->
+    <div class="hero-cta">
+        <a href="#investors" class="btn btn-primary">
+            <i class="fas fa-hand-holding-usd"></i> Meet Investors
+        </a>
+
+        <a href="#gallery" class="btn btn-outline">
+            <i class="fas fa-images"></i> See Children
+        </a>
+    </div>
+
+</div>
+
+    </section>
+
+    <!-- ================= INVESTORS (WITH REAL PROFILE PHOTOS) ================= -->
+    <section id="investors" class="investors container">
+      <h2 class="section-title">Our Investors</h2>
+      <div class="investor-grid">
+
+        <!-- Investor 1: Shedrack Thadey Masawe -->
+        <div class="investor-card">
+          <div class="investor-photo">
+            <!-- TODO: Replace this img src with your real photo of Shedrack,
+                 e.g. src="shedrack.jpg" -->
+            <img src="invester 1.jpeg"align-items="center">
+                 alt="Shedrack Thadey Masawe">
+          </div>
+          <div class="investor-name">Shedrack Thadey Masawe</div>
+          <div class="investor-role">Founding Investor</div>
+          <div class="investor-actions">
+            <a href="https://wa.me/255793720800" target="_blank" class="investor-link whatsapp">
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+            <a href="tel:+255793720800" class="investor-link call">
+              <i class="fas fa-phone-alt"></i> Call
+            </a>
+          </div>
+        </div>
+
+        <!-- Investor 2: Honesty Lyaruu -->
+        <div class="investor-card">
+          <div class="investor-photo">
+            <!-- TODO: Replace this img src with your real photo of Honesty,
+                 e.g. src="honesty.jpg" -->
+            <img src="invester 2.jpeg">
+                 alt="Honesty Lyaruu">
+          </div>
+          <div class="investor-name">Honesty Lyaruu</div>
+          <div class="investor-role">Second Investor</div>
+          <div class="investor-actions">
+            <a href="https://wa.me/255794285902" target="_blank" class="investor-link whatsapp">
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+            <a href="tel:+255794285902" class="investor-link call">
+              <i class="fas fa-phone-alt"></i> Call
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= MEDIA & BRANDING (UPLOAD LOGO + PHOTOS) ================= -->
+    <section id="media" class="media-branding container">
+      <h2 class="section-title">Media & Branding</h2>
+
+  
+
+      <div class="upload-grid">
+
+        <!-- FOUNDATION LOGO -->
+<div class="upload-slot">
+    <label><i class="fas fa-image"></i> Foundation Logo</label>
+
+    <div class="upload-preview" id="logoPreview">
+        <img src="logo.jpeg" alt="Foundation Logo">
+    </div>
+</div>
+
+    <!-- SHEDRACK PHOTO -->
+<div class="upload-slot">
+    <label><i class="fas fa-user-tie"></i> Shedrack Photo</label>
+
+    <div class="upload-preview" id="shedrackPreview">
+        <img src="invester 1.jpeg" alt="Shedrack Photo">
+    </div>
+</div>
+        <!-- HONESTY PHOTO UPLOAD -->
+       <div class="upload-slot">
+    <label><i class="fas fa-user-tie"></i> Honesty photo</label>
+
+    <div class="upload-preview" id="shedrackPreview">
+        <img src="invester 2.jpeg" alt="Shedrack Photo">
+    </div>
+      </div>
+    </section>
+
+    <!-- ================= KIDS GALLERY ================= -->
+    <section id="gallery" class="kids-gallery">
+  
+<div class="container">
+    <h2 class="section-title">Smiles We Support</h2>
+
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="badjo.jpg" alt="Joy">
+            <div class="gallery-caption"></div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="download (1).jpg" alt="Faith">
+            <div class="gallery-caption">Faith</div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="download (2).jpg" alt="Emmanuel">
+            <div class="gallery-caption">Emmanuel</div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="download (3).jpg" alt="Grace">
+            <div class="gallery-caption">Grace</div>
+
+        </div>
+          <div class="gallery-item">
+            <img src="download (4).jpg" alt="Grace">
+            <div class="gallery-caption">Grace</div>
+            
+        </div>
+    </div>
+</div>
+
+    </section>
+
+    <!-- ================= PARTNERS ================= -->
+    <section class="partners container">
+      <h2 class="section-title">Partners & Organizations</h2>
+      <div class="partner-logos">
+        <a href="#" title="UNICEF"><i class="fas fa-globe"></i></a>
+        <a href="#" title="Save the Children"><i class="fas fa-child"></i></a>
+        <a href="#" title="World Vision"><i class="fas fa-hands-helping"></i></a>
+        <a href="#" title="Red Cross"><i class="fas fa-plus-circle"></i></a>
+        <a href="#" title="Oxfam"><i class="fas fa-seedling"></i></a>
+        <a href="#" title="UNHCR"><i class="fas fa-home"></i></a>
+      </div>
+      <p style="margin-top: 2rem; color: #426b7a; font-size: 1rem;">Together we amplify impact.</p>
+    </section>
+
+    <!-- ================= FOOTER (LOGO AGAIN) ================= -->
+    <footer>
+ <div class="container footer-content">
+  <div class="logo" style="justify-content: center; margin-bottom: 1rem;">
+
+    <div class="logo-icon" style="background: transparent; padding: 0;">
+      <img src="logo.jpeg"
+           alt="Px Foundation Logo"
+           style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;">
+    </div>
+
+    <div class="logo-text" style="color: white;">
+      Px<span style="color: #f7b731;">Foundation</span>
+    </div>
+
+  </div>
+</div>
+        <p><i class="fas fa-heart"></i> Every child deserves a family <i class="fas fa-heart"></i></p>
+        <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.7;">
+          © 2025 PX Foundation. Protect.Expand.
+        </p>
+        <div style="margin-top: 1.5rem; font-size: 0.9rem;">
+          <span><i class="fab fa-whatsapp"></i> Shedrack: 0793720800</span>
+          <span style="margin-left: 20px;"><i class="fab fa-whatsapp"></i> Honesty: 0794285902</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ================= JAVASCRIPT: LIVE UPLOAD PREVIEWS ================= -->
+  <script>
+    // Helper: read a file and set as background/image preview
+    function setupUpload(inputId, previewId, isLogo) {
+      const input = document.getElementById(inputId);
+      const preview = document.getElementById(previewId);
+      if (!input || !preview) return;
+
+      input.addEventListener('change', function (e) {
+        const file = e.target.files[0];
+        if (!file) return;
+
+        const reader = new FileReader();
+        reader.onload = function (ev) {
+          // Clear the preview
+          preview.innerHTML = '';
+          const img = document.createElement('img');
+          img.src = ev.target.result;
+          img.alt = file.name;
+          preview.appendChild(img);
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    // Wire up the three upload slots
+    setupUpload('logoUpload', 'logoPreview', true);
+    setupUpload('shedrackUpload', 'shedrackPreview', false);
+    setupUpload('honestyUpload', 'honestyPreview', false);
+
+    // Optional: log uploaded filenames to console to help the user copy them
+    document.getElementById('logoUpload').addEventListener('change', function(e) {
+      if (e.target.files[0]) console.log('Logo file:', e.target.files[0].name);
+    });
+    document.getElementById('shedrackUpload').addEventListener('change', function(e) {
+      if (e.target.files[0]) console.log('Shedrack photo file:', e.target.files[0].name);
+    });
+    document.getElementById('honestyUpload').addEventListener('change', function(e) {
+      if (e.target.files[0]) console.log('Honesty photo file:', e.target.files[0].name);
+    });
+  </script>
+</body>
+</html>
